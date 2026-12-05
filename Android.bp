@@ -1,0 +1,15 @@
+// Minimal Kotlin app used to verify the build -> push -> launch pipeline (S0.2).
+// Not part of PRODUCT_PACKAGES; build with `m SmartiscanHello`.
+
+package {
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
+
+android_app {
+    name: "SmartiscanHello",
+    srcs: ["src/**/*.kt"],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+    sdk_version: "current",
+    min_sdk_version: "36",
+}
